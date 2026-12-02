@@ -1,7 +1,9 @@
 # AI HW1 (pro) — регрессия стоимости автомобиля
 
 Домашняя работа по предсказанию цены автомобиля (`selling_price`) на табличных данных.
-Ноутбук со всеми экспериментами: [`AI_HW1_Regression_with_inference_pro.ipynb`](AI_HW1_Regression_with_inference_pro.ipynb).
+
+* **Приложение (Streamlit):** https://car-price-hw-hq74ujykvfvr57ewntnamq.streamlit.app/
+* **Ноутбук со всеми экспериментами:** [`AI_HW1_Regression_with_inference_pro.ipynb`](AI_HW1_Regression_with_inference_pro.ipynb)
 
 ## Структура репозитория
 
@@ -56,7 +58,8 @@ main file — `app.py`.
 5. Нажмите **Deploy** и дождитесь сборки.
 6. Полученную ссылку добавьте вместо заглушки ниже и сдайте вместе с репозиторием.
 
-> Ссылка на развёрнутое приложение в Streamlit Community Cloud: **[[ссылка на Streamlit](https://car-price-hw-hq74ujykvfvr57ewntnamq.streamlit.app/)]**
+> Ссылка на развёрнутое приложение в Streamlit Community Cloud:
+> **https://car-price-hw-hq74ujykvfvr57ewntnamq.streamlit.app/**
 
 ## Как использовать сохранённую модель
 
