@@ -56,7 +56,7 @@ main file — `app.py`.
 5. Нажмите **Deploy** и дождитесь сборки.
 6. Полученную ссылку добавьте вместо заглушки ниже и сдайте вместе с репозиторием.
 
-> Ссылка на развёрнутое приложение в Streamlit Community Cloud: **[указать после деплоя]**
+> Ссылка на развёрнутое приложение в Streamlit Community Cloud: **[[ссылка на Streamlit](https://car-price-hw-hq74ujykvfvr57ewntnamq.streamlit.app/)]**
 
 ## Как использовать сохранённую модель
 
